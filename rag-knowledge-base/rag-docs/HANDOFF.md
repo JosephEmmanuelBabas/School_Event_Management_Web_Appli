@@ -6,7 +6,7 @@ This is the knowledge base for our Local RAG Agent. It covers Eventer: the code,
 
 ## 1. What to copy
 
-Copy everything inside `temporary/rag-docs/docs/` into your RAG project's `docs/` folder, then run `python ingest.py`.
+Copy everything inside `rag-knowledge-base/rag-docs/docs/` into your RAG project's `docs/` folder, then run `python ingest.py`.
 
 - **Count:** 43 Markdown files, 533 chunks with the guide's settings (1,000 characters each, 150 overlap). Ingestion embeds them in batches of 32, which takes a few minutes.
 - **Original PDFs:** don't add them as well. Every PDF is already converted inside `docs/` as cleaned Markdown, and adding the PDFs would index every fact twice. The PDFs also extract badly: table cells get scrambled, while the `.md` versions have real tables.

@@ -14,6 +14,7 @@ Group 2 DBA project Web App for the Database Administration course. The design (
 - [Starting over from scratch](#starting-over-from-scratch)
 - [Tests](#tests)
 - [Documentation](#documentation)
+- [RAG chatbot](#rag-chatbot)
 - [Project structure](#project-structure)
 - [Database](#database)
 - [Troubleshooting](#troubleshooting)
@@ -540,12 +541,24 @@ See [docs/testing.md](docs/testing.md) for what each layer covers.
 | [docs/testing.md](docs/testing.md) | Test layers, how to run them, what was verified |
 | [docs/limitations.md](docs/limitations.md) | Known limitations and the checklist for a real deployment |
 
+## RAG chatbot
+
+This project also served as the starting knowledge base for our final exam project: a local
+RAG (Retrieval-Augmented Generation) chatbot that answers questions about Eventer,
+Activities 2-6 and the Midterm. The Eventer application itself is unchanged.
+
+- Runs locally with Ollama: `llama3.1:8b` (chat) and `nomic-embed-text` (embeddings)
+- Initial knowledge base: [rag-knowledge-base/rag-docs/docs](rag-knowledge-base/rag-docs/docs). It was later
+  revised in the chatbot's own repository, which holds the current version.
+- Setup notes: [HANDOFF.md](rag-knowledge-base/rag-docs/HANDOFF.md)
+
 ## Project structure
 
 ```
 .
 ├── README.md
 ├── docs/                                  documentation and the database setup script
+├── rag-knowledge-base/                    starting documents for the RAG chatbot
 ├── frontend/                              React app (Vite)
 │   └── src/
 │       ├── api/                           fetch wrapper: CSRF token, errors, paging header
